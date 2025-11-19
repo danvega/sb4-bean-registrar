@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: sb4-bean-registrar
+
+app:
+  message-type: SMS
